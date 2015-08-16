@@ -9,3 +9,7 @@ Il est conseillé d'utiliser le plugin [GitHub Updater](https://github.com/afrag
 #Mises à jour
 Le plugin évolue pas à pas. Il est pleinement fonctionnel depuis la version 0.2 mais de nombreuses fonctionalités sont encore à venir.
 Consulter le [readme.txt](https://github.com/LoicEsk/datalizer/blob/master/readme.txt) pour le détails des évolutions. 
+
+#Screenshot
+![Version 0.2.3](http://www.eskell.fr/wp-content/uploads/2015/08/datalizer-screenshot-v0.2.3.png)
+Depuis la version 0.2.3, les courbes sont en couleurs.
