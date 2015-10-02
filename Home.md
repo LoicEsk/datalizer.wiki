@@ -1,5 +1,3 @@
-Welcome to the datalizer wiki!
-
 Le datalizer est un plugin pour WordPress. Il permet l'enregistrement et la visualisation de données physiques numériques. 
 
 #Installation
